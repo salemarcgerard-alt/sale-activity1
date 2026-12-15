@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#563522">
+  <title>Contact Us | KUTAW</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ===== SITE HEADER + NAVIGATION ===== -->
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <h2>KUTAW</h2>
+      <p>Milk Tea &amp; Snack Shop</p>
+    </a>
+
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== PAGE BANNER ===== -->
+    <section class="page-banner">
+      <h1>Contact KUTAW</h1>
+      <p>We would love to hear from you!</p>
+    </section>
+
+    <section class="contact-container">
+
+      <!-- ===== SHOP DETAILS ===== -->
+      <div class="contact-info">
+        <h2>Get In Touch</h2>
+        <p>Have questions about our drinks and snacks? Send us a message or visit our shop.</p>
+
+        <h3>Our Location</h3>
+        <p>Tiptip, Tagbilaran City, Bohol, Philippines</p>
+
+        <h3>Email Address</h3>
+        <p><a href="mailto:kutawtiptipbhl@gmail.com">kutawtiptipbhl@gmail.com</a></p>
+
+        <h3>Phone Number</h3>
+        <p><a href="tel:09512072693">0951-207-2693</a></p>
+
+        <h3>Business Hours</h3>
+        <p>Monday - Saturday</p>
+        <p>10:00 AM - 10:00 PM</p>
+      </div>
+
+      <!-- ===== MESSAGE FORM (opens the visitor's email app) ===== -->
+      <div class="contact-form">
+        <h2>Send Us a Message</h2>
+
+        <form action="mailto:kutawtiptipbhl@gmail.com" method="post" enctype="text/plain">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+          <label for="subject">What is your inquiry about?</label>
+          <select id="subject" name="subject" required>
+            <option value="">Select an option</option>
+            <option>Our Products</option>
+            <option>Product Prices</option>
+            <option>Feedback</option>
+            <option>Other Inquiry</option>
+          </select>
+
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ===== SITE FOOTER ===== -->
+  <footer class="site-footer">
+    <p>&copy; 2026 KUTAW Milk Tea &amp; Snack Shop. All Rights Reserved.</p>
+    <p>Tiptip, Tagbilaran City, Bohol, Philippines</p>
+  </footer>
+
+</body>
+</html>
